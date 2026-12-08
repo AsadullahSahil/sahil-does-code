@@ -15,6 +15,18 @@ export const metadata: Metadata = {
   title: "Contact | SahilDoesCode",
   description:
     "Get in touch with SahilDoesCode about website development, frontend projects, full-stack applications, and web development training.",
+
+  alternates: {
+    canonical: "/contact",
+  },
+
+  openGraph: {
+    title: "Contact | SahilDoesCode",
+    description:
+      "Get in touch with SahilDoesCode about website development, frontend projects, full-stack applications, and web development training.",
+    url: "/contact",
+    type: "website",
+  },
 };
 
 const contactLinks = [

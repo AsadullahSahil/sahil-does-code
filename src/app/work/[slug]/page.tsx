@@ -32,6 +32,17 @@ export async function generateMetadata({
   return {
     title: `${project.title} | SahilDoesCode`,
     description: project.shortDescription,
+
+    alternates: {
+      canonical: `/work/${project.slug}`,
+    },
+
+    openGraph: {
+      title: `${project.title} | SahilDoesCode`,
+      description: project.shortDescription,
+      url: `/work/${project.slug}`,
+      type: "article",
+    },
   };
 }
 

@@ -13,6 +13,18 @@ export const metadata: Metadata = {
   title: "About | SahilDoesCode",
   description:
     "Learn more about Sahil, a full-stack developer and web development instructor focused on building thoughtful digital experiences.",
+
+  alternates: {
+    canonical: "/about",
+  },
+
+  openGraph: {
+    title: "About | SahilDoesCode",
+    description:
+      "Learn more about Sahil, a full-stack developer and web development instructor focused on building thoughtful digital experiences.",
+    url: "/about",
+    type: "website",
+  },
 };
 
 const principles = [

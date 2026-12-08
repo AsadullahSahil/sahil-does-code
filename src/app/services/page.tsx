@@ -17,6 +17,18 @@ export const metadata: Metadata = {
   title: "Services | SahilDoesCode",
   description:
     "Explore web development, frontend engineering, full-stack development, website redesign, and HTML/CSS training services by SahilDoesCode.",
+
+  alternates: {
+    canonical: "/services",
+  },
+
+  openGraph: {
+    title: "Services | SahilDoesCode",
+    description:
+      "Explore web development, frontend engineering, full-stack development, website redesign, and HTML/CSS training services by SahilDoesCode.",
+    url: "/services",
+    type: "website",
+  },
 };
 
 const services = [

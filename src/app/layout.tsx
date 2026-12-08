@@ -45,6 +45,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
+    url: "/",
     locale: "en_US",
     siteName: "SahilDoesCode",
     title:
@@ -77,6 +78,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.SITE_URL || "http://localhost:3000"
   ),
+
+  alternates: {
+    canonical: "/",
+  },
 };
 
 

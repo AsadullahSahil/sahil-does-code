@@ -15,6 +15,18 @@ export const metadata: Metadata = {
   title: "Selected Work | SahilDoesCode",
   description:
     "Explore selected web development projects by SahilDoesCode, featuring healthcare websites, business platforms, and modern frontend interfaces.",
+
+  alternates: {
+    canonical: "/work",
+  },
+
+  openGraph: {
+    title: "Selected Work | SahilDoesCode",
+    description:
+      "Explore selected web development projects by SahilDoesCode, featuring healthcare websites, business platforms, and modern frontend interfaces.",
+    url: "/work",
+    type: "website",
+  },
 };
 
 const projectImages: Record<string, string> = {
