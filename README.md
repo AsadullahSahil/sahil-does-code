@@ -10,6 +10,11 @@ SahilDoesCode is the personal portfolio of a Full-Stack Developer and Web Develo
 
 The website is designed to present selected development projects, communicate professional services, and provide a convenient way for potential clients and collaborators to get in touch.
 
+## Project Status
+
+The portfolio is live and deployed. Its features and project
+showcases will continue to evolve as new work is added.
+
 ## Features
 
 - Responsive design for mobile, tablet, and desktop
